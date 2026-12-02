@@ -24,21 +24,21 @@
   var VIDEOS = [
     ['FI3UveEMT6w', 'Lay Down Sally', '1:29'],
     ['90GW6RbOyxE', 'Brown Eyed Girl', '1:41'],
+    ['ugQIPHQ_gmA', 'How Sweet it is to be Loved by You', '0:52'],
     ['z7ERxPp93jI', 'Tennessee Whiskey', '4:07'],
-    ['-oFX3Xi3hfE', 'Fly Me to the Moon', '2:36'],
-    ['KbnDTGxrVb0', 'Can\u2019t Help Falling in Love', '3:08'],
-    ['ugQIPHQ_gmA', 'How Sweet It Is (To Be Loved by You)', '0:52'],
-    ['SggGsHlfVck', 'Since I Fell for You', '1:39'],
-    ['z74XMEmmW1I', 'As (Stevie Wonder)', '2:39'],
-    ['sPbceyzsGBU', 'Beyond the Sea', '0:40'],
+    ['-oFX3Xi3hfE', 'Fly Me To The Moon Frank Sinatra (Cover)', '2:36'],
+    ['sPbceyzsGBU', 'Beyond The Sea', '0:40'],
     ['MOGY9CVSqHs', 'Dream', '0:56'],
     ['HmB5X_NChVc', 'Rock Me Baby', '0:35'],
+    ['KbnDTGxrVb0', 'I Can\u2019t Help Falling in Love (Elvis)', '3:08'],
     ['1PeQQ19VoVk', 'Walk On By', '1:02'],
+    ['SggGsHlfVck', 'Since I Fell for You', '1:39'],
     ['WVBA6c3KYpw', 'The Way You Look Tonight', '0:42'],
     ['A8rtG5rQzn4', 'Solitary Man', '0:36'],
+    ['z74XMEmmW1I', "Jerry Carpenter ('As') (Stevie Wonder)", '2:39'],
     ['yGQUlW289mY', 'So Far Away', '0:38'],
     ['xSfDsurJZdk', 'Home', '0:36'],
-    ['FIrPfMLFvhk', 'The Summer Wind', '0:41'],
+    ['FIrPfMLFvhk', 'The Summer Wind, Frank Sinatra (Cover)', '0:41'],
     ['NRj13vuSr8I', 'On & On', '0:32']
   ];
   var INITIAL = 8;
@@ -161,13 +161,13 @@
     if (form.action.indexOf('REPLACE_WITH_EMAIL') !== -1) {
       e.preventDefault();
       if (!form.reportValidity()) return;
-      note.textContent = 'Online booking is almost ready. For now, please call or text (714) 348-4065 and we\u2019ll get right back to you.';
+      note.textContent = 'The form is not connected yet. Please call (714) 348-4065.';
     }
   });
 
   /* Reveal on scroll */
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var els = document.querySelectorAll('.section-head, .member, .listen-photo, .listen-body, .feature-video, .events-body, .events-photos, .book-info, .book-form');
+    var els = document.querySelectorAll('.section-title, .feature-video, .gallery, .listen-photo, .listen-body, .video-grid, .book-info, .book-form');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
