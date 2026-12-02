@@ -66,7 +66,7 @@
     more.className = 'btn btn--ghost';
     more.type = 'button';
     more.setAttribute('aria-controls', 'video-grid');
-    more.textContent = 'Show all ' + VIDEOS.length + ' videos';
+    more.textContent = 'Show all videos';
     more.addEventListener('click', function () {
       var hidden = grid.querySelectorAll('li[hidden]');
       hidden.forEach(function (li) { li.hidden = false; });
