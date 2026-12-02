@@ -167,7 +167,7 @@
 
   /* Reveal on scroll */
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var els = document.querySelectorAll('.section-title, .feature-video, .gallery, .listen-photo, .listen-body, .video-grid, .book-info, .book-form');
+    var els = document.querySelectorAll('.section-title, .feature-video, .listen-photo, .listen-body, .video-grid, .book-info, .book-form');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
