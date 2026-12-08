@@ -232,6 +232,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .footer-meta { text-align: center; }
   .video-grid { grid-template-columns: 1fr; gap: 1rem; }
   .video-grid .yt-play { opacity: 1; transform: none; }
+  .hero { min-height: 0; }
+  .hero-copy { padding-top: 92px; padding-bottom: 1.8rem; }
+  .hero-ctas { margin-top: 1.3rem; }
+  .feature { padding-top: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
